@@ -27,8 +27,9 @@ const industryProjects = [
     subtitle: 'Event Director / Project Lead',
     role: 'Event Director / Project Lead',
     description: 'Joined mid-project to lead Bitcoin Rails Dubai, driving growth, partnerships, financial planning, and operations for a large-scale Bitcoin ecosystem event.',
-    highlights: ['Directed execution across business development and operations', 'Built B2B pipelines contributing to AED 195K+ in revenue', 'Automated outreach workflows to improve lead generation', 'Coordinated cross-functional teams and external stakeholders'],
+    highlights: ['Directed execution across business development and operations', 'Automated outreach workflows to improve lead generation', 'Coordinated cross-functional teams and external stakeholders'],
     tags: ['Project Management', 'Business Development', 'Financial Modeling', 'Sales Operations', 'Automation', 'Stakeholder Management'],
+    websiteUrl: 'https://bitcoinrails.co/',
   },
   {
     title: 'Humanity in AI',
